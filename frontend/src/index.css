@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #1a2332;
+  --color-paper: #f4f0e7;
+  --color-panel: #fffdfb;
+  --color-line: #e4dcd0;
+  --color-muted: #5e6872;
+  --color-accent: #b8431f;
+  --color-accent-strong: #8d3116;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root {
+    min-height: 100svh;
+  }
+}
+
+.route-map .mapboxgl-map {
+  overflow: visible;
+}
+
+.route-map .mapboxgl-canvas,
+.route-map .mapboxgl-canvas-container {
+  border-radius: 12px;
+}
+
+.checkpoint-popup .mapboxgl-popup-content {
+  border-radius: 12px;
+  padding: 10px 28px 12px 12px;
+}
+
+.checkpoint-popup .mapboxgl-popup-close-button {
+  font-size: 16px;
+  padding: 2px 6px;
+  color: var(--color-muted);
+}
